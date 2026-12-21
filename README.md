@@ -1,2 +1,29 @@
 # MobileArchitechAndProgramming
 Mobile Architech and Programming an application Portfolio Prep for SNHU CS-360
+
+# Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
+The application that I've developed is an Event Management App designed to help users keep track of upcoming events and receive reminders via SMS. The main goal of my app was to give users a simple way to create an account, add events, view their scheduled events, and manage them. Users could enter their information via event name, date, time, and description. The application also sends push notifications through SMS to remind users about their upcoming events. This was simply just an organization tool that helps users keep track of important events without having to rely on a more complicated calendar or manually remember. 
+
+# What screens and features were necessary to support user needs and produce a user-centered UI for the app? How did your UI designs keep users in mind? Why were your designs successful?
+The main screens that I used in my app development were the login screen, account creation functionality, home screen, and add/edit event screen. The login screen allows users to access their accounts and create accounts, the home screen displayed their upcoming events, the add/edit event screen allowed users to enter the event name, date, time, and description and send it to the database.
+
+I tried to keep the interface simple and easy to understand by using regular Android familiar UI and clear labels to separate the different functions into their own screens. For example, users did not have to navigate through multiple menus to add an event or view their upcoming events, which can be found essentially all in the same place. I used date and time pickers to make entering event information easier as well. These design choices were successful because they kept the simple design I had in mind and allowed users to accomplish the main tasks without necessary steps.
+
+# How did you approach the process of coding your app? What techniques or strategies did you use? How could those techniques or strategies be applied in the future?
+I approached the application by breaking the project into the separate screens and then worked on their features individually. I started with screens, then navigation, then database and other finishing touches. I used Java and XML in Android Studio, with SQLite to manage the database that stored user accounts and event information. I also separated some of the application's functionality into different classes that separately managed different areas, like the database helped class and SMS reminder class.
+
+One strategy that greatly helped me during my development process were testing features as I developed them instead of largely testing at the end of the development process. This helped me find bugs and defects earlier and thus left the finish product without much to debug. This also made problems easier to identify since I was able to fix them right away. I plan on using this agile approach in the future and will try to break larger problems into smaller tasks to ensure everything is working correctly.
+
+
+# How did you test to ensure your code was functional? Why is this process important, and what did it reveal?
+I tested my application using the Android emulator and manually going through the features to make sure they worked. I tested account creation, login, adding events, displaying events, and editing and deleting them. I also tested the notification functionality to see if the application handled SMS permissions correctly.
+
+Testing is important because it helps find problems that aren't obveious when looking at the code. For example, I ran into issues with storing the phone numebrs and requesting SMS permissions. I noticed that the application would not ask for SMS permissions when the user previously said no, but changed their minds and wanted SMS. I created more code in my SMS reminder class that allowed the user to get prompted if they wanted to change their mind about SMS reminders.
+
+# Consider the full app design and development process from initial planning to finalization. Where did you have to innovate to overcome a challenge?
+One area where I had to innovate was implementing SMS notifications and scheduling reminders for upcoming events. This required me to work with Android permissions, SharedPreferences, SmsManager, and AlarmManager. I had to figure out how to store a user's phone number without making it a requirement during account creation incase they did not want to share their phone number. I ended up asking the user if they wanted to use that phone number when clicking on SMS reminders and felt that it made much more sense than in the account creation screen.
+
+This approach made more sense because users who did not want to share their phone number and/or want SMS notifications can still use the application normally. This also taught me that it is important to consider how the individual features affect the overall user experience instead of simply thing to make everything work together in one place.
+
+# In what specific component of your mobile app were you particularly successful in demonstrating your knowledge, skills, and experience?
+I felt that I was very sucessful in developing the database functionality. I had prior experience with SQLite databases and understood how to create a database that stored user accounts and event information while making sure the events were associated with the correct accounts. I think I did pretty good to add, retrieve, update, and delete events from the database. I feel that this was one of the most important parts of the project because the application depends on being able to store and retrieve information correctly, and thus gave me even more experience with databases and how they interact with Android environments. 
